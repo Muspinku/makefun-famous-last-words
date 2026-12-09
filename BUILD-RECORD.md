@@ -53,4 +53,5 @@
   exit 0, stdout 0 bytes, all 91 bytes, same sha256 every run.
 - Repo files: main.py, README.md (3 live make.fun badges), LICENSE
   (MIT), .makefun/owner.json, candidates.txt, AUDIT.md, BUILD-RECORD.md.
-- Commit + push: see parent for the final HEAD (builder commits below).
+- Commit + push: 00d073e15ef4a612ef5b6556aeaf56a91fc1295d (root commit,
+  7 files), verified remote HEAD matches via git ls-remote.
